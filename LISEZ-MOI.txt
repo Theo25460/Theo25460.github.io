@@ -1,0 +1,8 @@
+ÉTAPLI — PACK GITHUB PAGES MOBILE
+
+1. Décompresse cette archive.
+2. Dans le dépôt Theo25460.github.io, téléverse TOUS les fichiers contenus dans ce dossier.
+3. Les fichiers doivent apparaître directement à la racine du dépôt, pas dans un sous-dossier.
+4. Active GitHub Pages depuis Settings > Pages > Deploy from a branch > main > /(root).
+
+Le CSS et le JavaScript sont intégrés directement dans les pages HTML : aucun dossier assets n’est nécessaire.

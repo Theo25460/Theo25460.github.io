@@ -1,0 +1,2 @@
+# Aucun vendeur publicitaire autorisé pour le moment.
+# Remplacer ce fichier par la ligne exacte fournie par Google AdSense avant activation.
